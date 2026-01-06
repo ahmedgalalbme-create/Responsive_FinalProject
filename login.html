@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login</title>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-[#f5f5e1] font-sans">
+
+ <header>
+        <nav class="bg-[#004E45] p-4 flex items-center justify-between">
+            <img src="./logo.png" alt="" class="w-[130px] h-[100px] ">
+
+            <ul class="flex gap-[50px] ml-[20px] text-[#FDFBF2]  ">
+                <li>
+                    <a href="index.html">Home</a>
+                </li>
+                <li>
+                    <a href="products.html">Products</a>
+                </li>
+                <li>
+                    <a href="login.html">Log-in</a>
+                </li>
+            </ul>
+            <div>
+                <button class="bg-transparent text-[#FDFBF2] border-[1px] border-[#FDFBF2] p-[10px] w-[100px]">Log
+                    In</button>
+                <button
+                    class="bg-[#CFA855] text-[#004E45] border-[1px] border-[#FDFBF2] mx-[10px] p-[10px] w-[100px]">CART</button>
+            </div>
+
+        </nav>
+    </header>
+
+<main class="min-h-[calc(100vh-120px)] flex items-center justify-center">
+  <div class="bg-[#FDFBF2] w-[350px] p-10 rounded-2xl text-center shadow-2xl">
+
+    <h1 class="text-2xl font-bold text-[#004E45] mb-2">
+      Welcome Back
+    </h1>
+
+    <p class="text-[#2C2C2C] mb-8">
+      Please login to your account
+    </p>
+
+    <form class="flex flex-col gap-4">
+      <input
+        type="email"
+        placeholder="Email"
+        required
+        class="p-3 rounded-lg border border-gray-300 focus:outline-none focus:border-[#004E45]"
+      >
+
+      <input
+        type="password"
+        placeholder="Password"
+        required
+        class="p-3 rounded-lg border border-gray-300 focus:outline-none focus:border-[#004E45]"
+      >
+
+      <button
+        type="submit"
+        class="mt-4 py-3 rounded-lg bg-[#004E45] text-white font-semibold hover:bg-[#00352f] transition">
+        Login
+      </button>
+    </form>
+
+    <span class="block mt-6 text-sm">
+      Don’t have an account?
+      <a href="#" class="text-[#004E45] font-bold hover:underline">
+        Sign up
+      </a>
+    </span>
+
+  </div>
+</main>
+
+<!-- FOOTER -->
+<footer class="bg-[#0b5345] text-white px-20 py-16">
+  <div class="max-w-7xl mx-auto flex justify-between gap-10">
+
+    <div>
+      <h3 class="text-xl mb-4">About</h3>
+      <p class="text-sm opacity-90 mb-4">
+        We are luxurious, flowers shop. Our Founder is Ahmed Galal a biomedical engineer who always dream of business
+      </p>
+      <button
+        onclick="window.location.href='index.html'"
+        class="bg-[#d4af5d] text-[#0b5345] px-6 py-3 font-bold">
+        Go to Top
+      </button>
+    </div>
+
+    <div>
+      <h3 class="text-xl mb-4">Product</h3>
+      <ul class="text-sm space-y-3">
+        <li class="hover:underline cursor-pointer">Home</li>
+        <li class="hover:underline cursor-pointer">THIS ME</li>
+        <li class="hover:underline cursor-pointer">Blog</li>
+        <li class="hover:underline cursor-pointer">Contact</li>
+      </ul>
+    </div>
+
+    <div>
+      <h3 class="text-xl mb-4">Resources</h3>
+      <ul class="text-sm space-y-3">
+        <li class="hover:underline cursor-pointer">About Us</li>
+        <li class="hover:underline cursor-pointer">Privacy Policy</li>
+        <li class="hover:underline cursor-pointer">Cookies Policy</li>
+        <li class="hover:underline cursor-pointer">Terms of Service</li>
+      </ul>
+    </div>
+
+    <div>
+      <h3 class="text-xl mb-4">Footer</h3>
+      <p class="text-sm mb-3">CONTACT US HERE</p>
+      <input
+        type="email"
+        placeholder="Email address"
+        class="bg-transparent border-b border-white/50 outline-none py-2 text-white w-full">
+    </div>
+
+  </div>
+
+  <div class="mt-10 h-px bg-white/20"></div>
+</footer>
+
+</body>
+</html>

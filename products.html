@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Products</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-[#fdfbf2] font-sans">
+
+
+<header>
+        <nav class="bg-[#004E45] p-4 flex items-center justify-between">
+            <img src="./logo.png" alt="" class="w-[130px] h-[100px] ">
+
+            <ul class="flex gap-[50px] ml-[20px] text-[#FDFBF2]  ">
+                <li>
+                    <a href="index.html">Home</a>
+                </li>
+                <li>
+                    <a href="products.html">Products</a>
+                </li>
+                <li>
+                    <a href="login.html">Log-in</a>
+                </li>
+            </ul>
+            <div>
+                <button class="bg-transparent text-[#FDFBF2] border-[1px] border-[#FDFBF2] p-[10px] w-[100px]">Log
+                    In</button>
+                <button
+                    class="bg-[#CFA855] text-[#004E45] border-[1px] border-[#FDFBF2] mx-[10px] p-[10px] w-[100px]">CART</button>
+            </div>
+
+        </nav>
+    </header>
+
+<main class="max-w-7xl mx-auto p-10">
+  <div class="flex gap-10">
+  <!-- FILTER -->
+  <aside class="w-60 bg-white p-5 rounded-xl shadow-lg h-[300px]">
+    <h2 class="text-xl font-bold text-[#004E45] mb-4">Filter</h2>
+
+    <label class="block">
+      <input type="checkbox" value="low" onclick="filterPrice()"> Under $20
+    </label>
+    <label class="block">
+      <input type="checkbox" value="mid" onclick="filterPrice()"> $20–$40
+    </label>
+    <label class="block">
+      <input type="checkbox" value="high" onclick="filterPrice()"> Above $40
+    </label>
+  </aside>
+
+  <section class="flex-1 text-center">
+
+    <input id="s"
+      class="border p-2 rounded-full mb-6"
+      placeholder="Search flowers">
+
+    <button onclick="serach()"
+      class="px-4 py-2 bg-[#004E45] text-white rounded-full">
+      Search
+    </button>
+
+    <div id="products"
+      class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 mt-8">
+    </div>
+
+  </section>
+
+</main>
+
+<footer class="bg-[#0b5345] text-white px-[80px] pt-[60px] pb-[40px] font-[Arial,Helvetica,sans-serif]">
+  
+  <div class="flex justify-between gap-[40px]">
+
+
+    <div class="max-w-[300px]">
+      <h3 class="text-[20px] mb-[20px]">About</h3>
+      <p class="text-[14px] opacity-90">
+        We are luxurious, flowers shop. Our Founder is Ahmed Galal a biomedical engineer who always dream of business
+      </p>
+      <button
+        onclick="window.location.href='index.html'"
+        class="mt-[20px] bg-[#d4af5d] text-[#0b5345] px-[24px] py-[12px] font-bold cursor-pointer">
+        Go to Top
+      </button>
+    </div>
+
+
+    <div>
+      <h3 class="text-[20px] mb-[20px]">Product</h3>
+      <ul class="list-none">
+        <li class="mb-[12px] text-[14px] opacity-90 cursor-pointer hover:underline">Home</li>
+        <li class="mb-[12px] text-[14px] opacity-90 cursor-pointer hover:underline">THIS ME</li>
+        <li class="mb-[12px] text-[14px] opacity-90 cursor-pointer hover:underline">Blog</li>
+        <li class="mb-[12px] text-[14px] opacity-90 cursor-pointer hover:underline">Contact</li>
+      </ul>
+    </div>
+
+ 
+    <div>
+      <h3 class="text-[20px] mb-[20px]">Resources</h3>
+      <ul class="list-none">
+        <li class="mb-[12px] text-[14px] opacity-90 cursor-pointer hover:underline">About Us</li>
+        <li class="mb-[12px] text-[14px] opacity-90 cursor-pointer hover:underline">Privacy Policy</li>
+        <li class="mb-[12px] text-[14px] opacity-90 cursor-pointer hover:underline">Cookies Policy</li>
+        <li class="mb-[12px] text-[14px] opacity-90 cursor-pointer hover:underline">Terms of Service</li>
+      </ul>
+    </div>
+
+
+    <div class="max-w-[250px]">
+      <h3 class="text-[20px] mb-[20px]">Footer</h3>
+      <p class="text-[14px] opacity-90 mb-[10px]">CONTACT US HERE</p>
+      <input
+        type="email"
+        placeholder="Email address"
+        class="w-full bg-transparent border-b border-white/50 py-[10px] text-white outline-none placeholder-white/60"
+      >
+    </div>
+
+  </div>
+
+  <div class="mt-[40px] h-[1px] bg-white/20"></div>
+
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
